@@ -1,0 +1,16 @@
+# Readscore runtime + tooling dependencies (Python 3.11).
+# Everything is installed with pip from this one file: pip3 install -r requirements.txt
+gradio==6.16.0
+fastapi==0.139.0
+uvicorn==0.51.0
+jinja2==3.1.6
+python-multipart==0.0.32
+pydantic==2.12.3
+textstat==0.7.13
+matplotlib==3.9.2
+
+# textstat 0.7.13 does not import pkg_resources, so a modern setuptools is fine.
+
+# Test suite
+pytest==9.1.1
+httpx==0.28.1
