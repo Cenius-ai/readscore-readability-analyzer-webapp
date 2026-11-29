@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Readscore">
+  <rect width="32" height="32" rx="8" fill="#132030"/>
+  <rect y="26" width="32" height="6" fill="#bd9121"/>
+  <path d="M10 22V10h5.4c2.6 0 4.2 1.4 4.2 3.7 0 1.7-.9 2.9-2.4 3.3l2.8 5h-2.8l-2.4-4.4h-2.2V22H10zm2.6-6.5h2.5c1.2 0 1.9-.6 1.9-1.6s-.7-1.6-1.9-1.6h-2.5v3.2z" fill="#fcffff"/>
+</svg>
