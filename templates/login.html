@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign in - Readscore Readability Analyzer</title>
+    <meta
+      name="description"
+      content="Readscore scores English prose for readability with Flesch Reading Ease, Flesch-Kincaid Grade, Gunning Fog and SMOG, highlights difficult sentences and suggests where to split them."
+    />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script src="/assets/login.js" defer></script>
+  </head>
+  <body class="auth-body">
+    <main class="auth-shell">
+      <div class="auth-card">
+        <section class="auth-main">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">R</span>
+            <span>
+              <span class="brand-name">Readscore</span>
+              <span class="brand-sub">Readability analyzer</span>
+            </span>
+          </div>
+
+          <h1>Sign in to score your prose</h1>
+          <p class="lede">
+            Paste a page, a changelog or a lesson and see how it reads: Flesch,
+            Flesch-Kincaid, Gunning Fog and SMOG, the sentences that drag the score
+            down, and where to cut them.
+          </p>
+
+          <form method="post" action="/login" class="auth-form" novalidate>
+            <input type="hidden" name="next" value="{{ next_path }}" />
+
+            <div class="field">
+              <label for="username">Username or email</label>
+              <input
+                id="username"
+                name="username"
+                type="text"
+                value="{{ username }}"
+                autocomplete="username"
+                autocapitalize="none"
+                autocorrect="off"
+                spellcheck="false"
+                required
+                autofocus
+              />
+              <p class="field-error" data-field-error aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="password">Password</label>
+              <div class="password-row">
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="ghost-btn"
+                  data-toggle-password="password"
+                  aria-pressed="false"
+                  aria-controls="password"
+                >
+                  Show
+                </button>
+              </div>
+              <p class="field-error" data-field-error aria-live="polite"></p>
+            </div>
+
+            {% if error %}
+            <p class="form-error" role="alert">{{ error }}</p>
+            {% endif %}
+
+            <button type="submit" class="primary-btn" data-submit>Sign in</button>
+          </form>
+
+          <p class="auth-foot">
+            <span>Single document scoring</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>No text leaves this machine</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>v{{ version }} - MIT</span>
+          </p>
+        </section>
+
+        <aside class="auth-side" aria-labelledby="side-title">
+          <div class="demo-card">
+            <p class="demo-title">Try it now</p>
+            <p class="demo-creds">
+              Demo: <code>{{ demo_email }}</code> / <code>{{ demo_password }}</code>
+            </p>
+            <button type="button" class="link-btn" data-fill-demo>
+              Use demo credentials
+            </button>
+          </div>
+
+          <h2 id="side-title">What you get inside</h2>
+          <ul class="feature-list">
+            <li>
+              <span class="icon" aria-hidden="true">1</span>
+              Four score cards - Flesch Reading Ease, Flesch-Kincaid Grade, Gunning
+              Fog and SMOG - each with a plain-English reading.
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">2</span>
+              Sentence-by-sentence difficulty highlighting, with a switch that shows
+              only the difficult lines.
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">3</span>
+              A grade-level chart, a band distribution chart and splitting tips for
+              every sentence over your threshold.
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">4</span>
+              Saved analyses you can reopen or delete - the last five ship with the
+              demo account.
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>
