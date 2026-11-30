@@ -63,7 +63,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Folder layout: `app/`, `assets/`, `templates/`, `tests/`. Starting up is just `./install.sh`: it installs what is needed and pre-fills the database so you have data to work with straight away. Built in Full-stack app (55 files). See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
+Folder layout: `app/`, `assets/`, `templates/`, `tests/`. Starting up is just `./install.sh`: it installs what is needed and pre-fills the database so you have data to work with straight away. Built in Full-stack app (45 files). See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## FAQ
 
